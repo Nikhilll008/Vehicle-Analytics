@@ -11,7 +11,7 @@ const REFRESH_INTERVAL = 3000;
 
 function App() {
   const [page, setPage] = useState("dashboard");
-  const [run, setRun] = useState(null);
+  const [run, setRun] = useState(null); 
   const [events, setEvents] = useState([]);
   const [runs, setRuns] = useState([]);
   const [selectedRunId, setSelectedRunId] = useState("");
